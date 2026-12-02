@@ -51,12 +51,16 @@
 
 </div>
 
-## 📊 GitHub Stats
+## 📊 GitHub & LeetCode Stats
 
 <div align="center">
 
 <img height="180" alt="GitHub Stats" src="https://github-readme-stats-eight-theta.vercel.app/api?username=appleiphonedddd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="180" alt="Top Languages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=appleiphonedddd&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br />
+
+<img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/你的LEETCODE帳號?theme=dark&border=0&ext=heatmap" />
 
 </div>
 
