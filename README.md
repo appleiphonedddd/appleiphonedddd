@@ -60,7 +60,7 @@
 
 <br />
 
-<img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/你的LEETCODE帳號?theme=dark&border=0&ext=heatmap" />
+<img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/EgorAlexMorozov?theme=dark&border=0&ext=heatmap" />
 
 </div>
 
