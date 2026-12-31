@@ -1,8 +1,6 @@
 <div align="center">
 
-# 👋 Egor Alekseyevich Morozov
-
-**Exploring how machines reason — across text, images, and agents.**
+# 👋 Lee Chih-Pin (Egor Alekseyevich Morozov)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=appleiphonedddd&label=Profile%20Views&color=0e75b6&style=flat-square)
 [![Followers](https://img.shields.io/github/followers/appleiphonedddd?style=flat-square&logo=github&label=Followers)](https://github.com/appleiphonedddd)
@@ -16,7 +14,6 @@
 - 🔭 Working on **Prompt-based Reasoning**, **MLLM Reasoning**, and **Visual Token Pruning**
 - 🌱 Currently learning **LLM**, **HPC**, and **Multi-Agent Systems**
 - ⚡ Interested in making large models faster, leaner, and better at reasoning
-- 💬 Ask me about Python, Docker, or efficient multimodal models
 
 ## 🛠️ Tech Stack
 
@@ -51,7 +48,7 @@
 
 </div>
 
-## 📊 GitHub & LeetCode Stats
+## 📊 GitHub & Competitive Programming
 
 <div align="center">
 
@@ -60,7 +57,15 @@
 
 <br />
 
-<img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/Lee-Chih-Pin?theme=dark&border=0&ext=heatmap" />
+<a href="https://leetcode.com/u/Lee-Chih-Pin/">
+  <img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/Lee-Chih-Pin?theme=dark&border=0&ext=contest" />
+</a>
+
+<br />
+
+<a href="https://codeforces.com/profile/LeeChihPin">
+  <img alt="Codeforces Stats" src="https://codeforces-readme-stats.vercel.app/api/card?username=LeeChihPin" />
+</a>
 
 </div>
 
@@ -71,6 +76,8 @@
 ## 📫 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-appleiphonedddd-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/appleiphonedddd)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Lee--Chih--Pin-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Lee-Chih-Pin/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-LeeChihPin-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/LeeChihPin)
 
 *Thanks for stopping by — feel free to open an issue or say hi!* ✨
 
